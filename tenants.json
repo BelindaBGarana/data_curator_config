@@ -11,11 +11,6 @@
       "config_location":"dcc/MC2/dca_config.json"
     },
     {
-      "name":"AD Knowledge Portal",
-      "synapse_asset_view":"syn51324810",
-      "config_location":"dcc/ADKP/dca_config.json"
-    },
-    {
       "name":"VEOIBD",
       "synapse_asset_view":"syn51397378",
       "config_location":"dcc/VEOIBD/dca_config.json"
@@ -26,11 +21,6 @@
       "config_location":"dcc/BTC/dca_config.json"
     },
     {
-      "name":"HTAN All Projects",
-      "synapse_asset_view":"syn20446927",
-      "config_location":"dcc/HTAN/dca_config.json"
-    },
-    {
       "name":"Gray Foundation",
       "synapse_asset_view":"syn28142805",
       "config_location":"dcc/GF/dca_config.json"
@@ -39,11 +29,6 @@
       "name":"NF-OSI",
       "synapse_asset_view":"syn16858331",
       "config_location":"dcc/NF-OSI/dca_config.json"
-    },
-    {
-      "name":"EL",
-      "synapse_asset_view":"syn51753858",
-      "config_location":"dcc/EL/dca_config.json"
     },
     {
       "name":"DCA Test No Folders",
